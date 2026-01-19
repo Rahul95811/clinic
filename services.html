@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | Care Plus Clinic</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .service-detail-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card-full {
+            background: #fff;
+            padding: 40px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+            border-top: 5px solid var(--secondary-color);
+            transition: var(--transition);
+        }
+
+        .service-card-full:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        .service-card-full i {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+        }
+
+        .service-card-full h3 {
+            margin-bottom: 15px;
+            color: var(--primary-color);
+        }
+
+        .service-card-full ul {
+            margin-top: 20px;
+            text-align: left;
+        }
+
+        .service-card-full ul li {
+            margin-bottom: 8px;
+            font-size: 0.9rem;
+            color: var(--text-light);
+            display: flex;
+            align-items: center;
+        }
+
+        .service-card-full ul li::before {
+            content: "•";
+            color: var(--secondary-color);
+            font-weight: bold;
+            margin-right: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="container" style="display: flex; align-items: center; justify-content: space-between; width: 100%;">
+            <a href="index.html" class="logo">CARE <span>PLUS CLINIC</span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html" class="active">Services</a></li>
+                <li><a href="doctors.html">Doctors</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars" style="font-size: 1.5rem; color: #003366;"></i>
+            </div>
+        </div>
+    </nav>
+
+    <section style="background: var(--bg-light); padding: 60px 0;">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Comprehensive Services</h2>
+                <p>We offer specialized care across various departments to ensure you receive the best possible
+                    treatment under one roof.</p>
+            </div>
+
+            <div class="service-detail-grid">
+                <!-- General Medicine -->
+                <div class="service-card-full">
+                    <i class="fas fa-stethoscope"></i>
+                    <h3>General Medicine</h3>
+                    <p>Primary healthcare for families, including diagnosis and management of acute and chronic
+                        illnesses.</p>
+                    <ul>
+                        <li>Routine Checkups</li>
+                        <li>Fever Treatment</li>
+                        <li>Diabetes Management</li>
+                        <li>Hypertension Care</li>
+                    </ul>
+                </div>
+
+                <!-- Dental Care -->
+                <div class="service-card-full">
+                    <i class="fas fa-tooth"></i>
+                    <h3>Dental Care</h3>
+                    <p>Advanced dental treatments ranging from preventive care to cosmetic dentistry and oral surgery.
+                    </p>
+                    <ul>
+                        <li>Teeth Cleaning</li>
+                        <li>Root Canal Treatment</li>
+                        <li>Dental Implants</li>
+                        <li>Orthodontics</li>
+                    </ul>
+                </div>
+
+                <!-- Pediatrics -->
+                <div class="service-card-full">
+                    <i class="fas fa-baby-carriage"></i>
+                    <h3>Pediatrics</h3>
+                    <p>Specialized medical care for children from birth through adolescence, ensuring healthy
+                        development.</p>
+                    <ul>
+                        <li>Vaccinations</li>
+                        <li>Newborn Care</li>
+                        <li>Growth Monitoring</li>
+                        <li>Child Nutrition</li>
+                    </ul>
+                </div>
+
+                <!-- Diagnostics -->
+                <div class="service-card-full">
+                    <i class="fas fa-x-ray"></i>
+                    <h3>Diagnostics</h3>
+                    <p>Precise and timely diagnostic services using the latest imaging and laboratory technology.</p>
+                    <ul>
+                        <li>Blood Tests</li>
+                        <li>Digital X-Ray</li>
+                        <li>Ultrasound</li>
+                        <li>ECG</li>
+                    </ul>
+                </div>
+
+                <!-- Physiotherapy -->
+                <div class="service-card-full">
+                    <i class="fas fa-walking"></i>
+                    <h3>Physiotherapy</h3>
+                    <p>Rehabilitation services to restore movement and function after injury, surgery, or illness.</p>
+                    <ul>
+                        <li>Pain Management</li>
+                        <li>Sports Injury Rehab</li>
+                        <li>Post-Surgery Recovery</li>
+                        <li>Geriatric Care</li>
+                    </ul>
+                </div>
+
+                <!-- Orthopedics -->
+                <div class="service-card-full">
+                    <i class="fas fa-bone"></i>
+                    <h3>Orthopedics</h3>
+                    <p>Expert care for musculoskeletal issues, bones, joints, and ligaments.</p>
+                    <ul>
+                        <li>Fracture Care</li>
+                        <li>Joint Pain Treatment</li>
+                        <li>Arthritis Management</li>
+                        <li>Spine Care</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo" style="color: #fff; margin-bottom: 20px; display: block;">CARE
+                        <span style="color: var(--secondary-color);">PLUS CLINIC</span></a>
+                    <p>Providing trusted healthcare for your family with a commitment to excellence and affordability.
+                    </p>
+                </div>
+                <div class="footer-col" style="text-align: right;">
+                    <a href="contact.html" class="btn btn-primary">Book Now</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Care Plus Clinic. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

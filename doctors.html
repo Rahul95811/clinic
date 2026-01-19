@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Doctors | Care Plus Clinic</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .doctor-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .doctor-card {
+            background: #fff;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+            overflow: hidden;
+            transition: var(--transition);
+            text-align: center;
+        }
+
+        .doctor-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .doctor-img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+        }
+
+        .doctor-info {
+            padding: 25px;
+        }
+
+        .doctor-info h3 {
+            color: var(--primary-color);
+            margin-bottom: 5px;
+        }
+
+        .doctor-info .qualification {
+            color: var(--secondary-color);
+            font-weight: 500;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .doctor-info .exp {
+            color: var(--text-light);
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="container" style="display: flex; align-items: center; justify-content: space-between; width: 100%;">
+            <a href="index.html" class="logo">CARE <span>PLUS CLINIC</span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="doctors.html" class="active">Doctors</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars" style="font-size: 1.5rem; color: #003366;"></i>
+            </div>
+        </div>
+    </nav>
+
+    <section>
+        <div class="container">
+            <div class="section-title">
+                <h2>Meet Our Expert Doctors</h2>
+                <p>A team of highly qualified specialists dedicated to providing the best medical care.</p>
+            </div>
+
+            <div class="doctor-grid">
+                <!-- Doctor 1 -->
+                <div class="doctor-card">
+                    <img src="doctor_male.png" alt="Dr. Rajesh Kumar" class="doctor-img">
+                    <div class="doctor-info">
+                        <h3>Dr. Rajesh Kumar</h3>
+                        <span class="qualification">MD - General Medicine</span>
+                        <span class="exp">18+ Years Experience</span>
+                        <a href="contact.html" class="btn btn-outline" style="width: 100%;">Book Appointment</a>
+                    </div>
+                </div>
+
+                <!-- Doctor 2 -->
+                <div class="doctor-card">
+                    <img src="doctor_female.png" alt="Dr. Sneha Sharma" class="doctor-img">
+                    <div class="doctor-info">
+                        <h3>Dr. Sneha Sharma</h3>
+                        <span class="qualification">MDS - Orthodontics</span>
+                        <span class="exp">12+ Years Experience</span>
+                        <a href="contact.html" class="btn btn-outline" style="width: 100%;">Book Appointment</a>
+                    </div>
+                </div>
+
+                <!-- Doctor 3 -->
+                <div class="doctor-card">
+                    <img src="doctor_male.png" alt="Dr. Amit Patel" class="doctor-img">
+                    <div class="doctor-info">
+                        <h3>Dr. Amit Patel</h3>
+                        <span class="qualification">MD - Pediatrics</span>
+                        <span class="exp">15+ Years Experience</span>
+                        <a href="contact.html" class="btn btn-outline" style="width: 100%;">Book Appointment</a>
+                    </div>
+                </div>
+
+                <!-- Doctor 4 -->
+                <div class="doctor-card">
+                    <img src="doctor_female.png" alt="Dr. Ananya Iyer" class="doctor-img">
+                    <div class="doctor-info">
+                        <h3>Dr. Ananya Iyer</h3>
+                        <span class="qualification">BPT - Physiotherapy</span>
+                        <span class="exp">10+ Years Experience</span>
+                        <a href="contact.html" class="btn btn-outline" style="width: 100%;">Book Appointment</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Care Plus Clinic. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
